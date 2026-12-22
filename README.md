@@ -1,10 +1,10 @@
-# Lucas Frery 
+# Lucas Frery | Electronics Engineer
 
-I am an **Electronics Hardware Engineer** specialising in PCB design, embedded systems, and system integration.
+Graduated from ESTACA (France) and passionate about hardware and embedded systems.
 
-My work takes products from early requirements to validated hardware: electrical architecture, component selection, schematic design, PCB layout, prototyping, board bring-up, and measurement-led debugging. I combine practical lab work with systems thinking to turn technical requirements into reliable electronics.
+I spend my free time designing PCBs and building embedded systems around STM32 and ESP32, with a particular interest in drone avionics, RF communication and robotics.
 
-I am particularly drawn to applications where hardware must be robust, measurable, and practical. My focus is on developing electronics that are not merely functional on paper, but well understood, thoroughly validated, and ready to integrate into complete systems.
+One project at a time!
 
 ---
 
@@ -24,10 +24,7 @@ I am particularly drawn to applications where hardware must be robust, measurabl
 ![SPI](https://img.shields.io/badge/SPI-333333?style=flat-square)
 ![I²C](https://img.shields.io/badge/I%C2%B2C-333333?style=flat-square)
 ![UART](https://img.shields.io/badge/UART-333333?style=flat-square)
-![PWM](https://img.shields.io/badge/PWM-333333?style=flat-square)
-![SPWM](https://img.shields.io/badge/SPWM-333333?style=flat-square)
 ![CAN](https://img.shields.io/badge/CAN-333333?style=flat-square)
-![LIN](https://img.shields.io/badge/LIN-333333?style=flat-square)
 
 ### EDA & Engineering Tools
 
@@ -44,7 +41,16 @@ I am particularly drawn to applications where hardware must be robust, measurabl
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white)
+
+---
+
+### Featured Projects
+
+- **[Quadcopter Drone](https://github.com/lxfry/Quadcopter_Drone)** — Drone avionics, embedded firmware and wireless flight control.
+- **[BSPD](https://github.com/lxfry/Brake_System_Plausibility_Device)** — Safety-critical PCB design for Formula Student.
+- **[ESP-NOW](https://github.com/lxfry/ESP-NOW)** — Peer-to-peer wireless communication between ESP32 devices.
+- **[Xbox Controller to ESP32](https://github.com/lxfry/XBOX-controller_toESP32)** — USB Host HID implementation on ESP32-S3.
 
 ---
 
