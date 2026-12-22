@@ -49,4 +49,4 @@ I am particularly drawn to applications where hardware must be robust, measurabl
 ---
 
 ### Contact
-[e-portfolio](https://lucasfrery.com/)   |   [LinkedIn](https://www.linkedin.com/in/lucas-frery-466021255/?isSelfProfile=true)   |   [CV](https://www.lucasfrery.com/CV_Lucas_Frery.pdf)
+[e-portfolio](https://lucasfrery.com/)   |   [LinkedIn](https://www.linkedin.com/in/lucas-frery-466021255/?isSelfProfile=true)  |   [X.com](https://x.com/L_Frery)
