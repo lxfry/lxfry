@@ -1,10 +1,10 @@
 # Lucas Frery | Electronics Engineer
 
-Graduated from ESTACA (France) and passionate about hardware and embedded systems.
+Graduated from ESTACA, I specialise in PCB design, embedded systems, and system integration.
 
-I spend my free time designing PCBs and building embedded systems around STM32 and ESP32, with a particular interest in drone avionics, RF communication and robotics.
+I develop hardware from initial requirements to physical prototypes, covering electrical architecture, component selection, schematic design, PCB layout, board bring-up, testing and debugging.
 
-One project at a time!
+Passionate about robotics, drone avionics and embedded technologies, I use my personal projects to explore new architectures, develop practical solutions and continuously expand my engineering skills.
 
 ---
 
